@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎡 Roleta do Ray</title>
+    <!-- Fonte Moderna -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🎡 Roleta do Ray <span>🎡</span></h1>
+            <p class="subtitulo">Gire a Roleta e Descubra Seu Prêmio Especial!</p>
+        </header>
+
+        <div class="roleta-wrapper">
+            <div class="roleta-container">
+                <!-- Ponteiro estilizado em 3D -->
+                <div class="ponteiro"></div>
+                <canvas id="roleta" width="600" height="600"></canvas>
+            </div>
+        </div>
+
+        <button id="girarBtn">GIRAR A ROLETA</button>
+    </div>
+
+    <!-- Modal de resultado com Glassmorphism -->
+    <div id="modalResultado" class="modal">
+        <div class="modal-conteudo">
+            <h2>🎉 PARABÉNS!!! 🎉</h2>
+            
+            <div id="premioIcone" class="premio-icone">🎁</div>
+            <h3 id="premioNome">Prêmio</h3>
+            <p id="premioDescricao">Descrição do prêmio.</p>
+
+            <!-- Botão do WhatsApp Integrado -->
+            <a href="whatsapp://send?text=Fala Ray! Acabei de rodar a sua roleta e ganhei um prêmio! 😎" class="btn-whatsapp">
+                Chama o Ray no Whatsapp para Reclamar o Seu Prêmio!!!
+            </a>
+
+            <button id="fecharModal">Fechar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
